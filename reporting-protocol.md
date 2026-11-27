@@ -25,6 +25,9 @@ should jump, a failure when one happens, and pain when it occurs.
 **Rep-out lines** (Strength-block main lifts, `sbs-progression-rules.md` §4a): the number
 written is the reps done at the line's cap (RIR 1, or RIR 2 where overridden); unchanged = exactly the target (`4+` unchanged = 4). An
 appended pain, joint or stop-rule note means the set is not scored.
+**Calibration rep-outs** (added 2026-11-27, §6 replacement rule 6) are parsed the same way at
+the RIR 2 cap; a "form broke" note scores the reps written. They set the next load through the
+§2 formula, not the §4 table.
 
 **HIIT lines**: parsed per `system/conditioning-hiit.md` §9 — a changed number is actual
 output (watts, pace, speed); an appended HR is peak HR for that rep. A skipped HIIT session

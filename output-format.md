@@ -152,6 +152,9 @@ BONE (optional — any time today)
 last working set of each main lift reads
 `[Lift] — Set [N] (rep-out, RIR 1) — [weight] — [target]+` (`RIR 2` where the lift's cap is overridden). In the coaching view the line says
 `[sets] x [reps], last set [reps]+ @ RIR 1`.
+The same line format marks a **calibration rep-out** (added 2026-11-27, `sbs-progression-rules.md`
+§6 replacement rule 6) on the last set of a newly calibrated, externally loaded movement, in any
+block, always `(rep-out, RIR 2)`.
 
 **POWER section (added 2026-10-26, `system/power-and-plyometrics.md` §8).** Only while the
 module is active. Sits after `PREHAB` and before `WARMUP`; one line per set, rest once per

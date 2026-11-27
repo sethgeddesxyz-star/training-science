@@ -541,6 +541,16 @@ choice.
    overrides an exclusion or an open Pain Response Protocol.
 6. **First session is a calibration.** Conservative load, labelled in the progression note,
    confirmed before progressing.
+   **Calibration rep-out (added 2026-11-27, approved).** On a calibration session for an
+   externally loaded movement (DB, cable, machine, barbell), the last set is a rep-out capped
+   at **RIR 2**, ended early if form breaks. Next session's load comes from the §2
+   RIR-adjusted Epley, inverted for that week's rep target and RIR, rounded down to the
+   available increment. If reps + 2 > 12 the formula is invalid: move up one increment and
+   restart at the window floor. Not used for TRX/strap steps, bodyweight movements, or
+   anything under an open Pain Response Protocol. Checklist line:
+   `[Lift] — Set [N] (rep-out, RIR 2) — [load] — [target]+`. Why: a clean calibration only
+   shows the load was not too heavy; one capped rep-out shows how far under it was, so
+   session 2 opens at the right load instead of creeping up over several sessions.
 
 **Exempt from rotation:** the fixed prehab block, any exercise held by an injury or pain
 protocol, bodyweight ladders still climbing (the `BW` family only: they vary through their own
