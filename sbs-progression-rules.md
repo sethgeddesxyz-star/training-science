@@ -545,8 +545,11 @@ choice.
    externally loaded movement (DB, cable, machine, barbell), the last set is a rep-out capped
    at **RIR 2**, ended early if form breaks. Next session's load comes from the §2
    RIR-adjusted Epley, inverted for that week's rep target and RIR, rounded down to the
-   available increment. If reps + 2 > 12 the formula is invalid: move up one increment and
-   restart at the window floor. Not used for TRX/strap steps, bodyweight movements, or
+   available increment. If reps + 2 > 12 (revised 2026-11-27, approved), still use the formula
+   without the 12-rep limit, invert it for next week's rep target and RIR, round down, and cap
+   the jump at **+25%** of the calibration load. (The first version, one increment up at the
+   window floor, under-corrected the very sets the rep-out exists to catch: 16 and 24 reps
+   from failure moved the load by one stack step.) Not used for TRX/strap steps, bodyweight movements, or
    anything under an open Pain Response Protocol. Checklist line:
    `[Lift] — Set [N] (rep-out, RIR 2) — [load] — [target]+`. Why: a clean calibration only
    shows the load was not too heavy; one capped rep-out shows how far under it was, so

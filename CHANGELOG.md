@@ -10,7 +10,7 @@ or clarified rule also carries its own `(added YYYY-MM-DD)` note.
 - **`sbs-progression-rules.md` §6 replacement rule 6: calibration rep-out (2026-11-27).** The
   calibration session of a newly rotated, externally loaded movement ends with a rep-out capped
   at RIR 2; the next load comes from the inverted §2 Epley (reps + 2 > 12 → one increment up,
-  window floor). Not for TRX steps, bodyweight movements or open pain protocols. Line format in
+  window floor; revised same day: uncapped formula, inverted for next week's target, jump capped at +25%). Not for TRX steps, bodyweight movements or open pain protocols. Line format in
   `output-format.md`, parsing in `reporting-protocol.md`.
 - **`suspension-trainer.md` §2: untaped fallback (2026-11-09).** When floor marks cannot be
   taped or the user cannot use them, the first working foot position is Step 0 and each step
