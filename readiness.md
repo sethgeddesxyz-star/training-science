@@ -40,7 +40,7 @@ flag noted, and the §3 decision tree runs on what was actually done, as always.
 
 | Flag | Lifting session | HIIT session |
 |---|---|---|
-| `SLEEP` or `FATIGUE` | **Loads −5%** on every working set (rounded down to the increment; a load that cannot drop one increment stays and drops its rep target to the window floor instead). **No rep-out, no AMRAP, no maintenance set.** RIR target +1. Rest unchanged. Prehab, warmup ramp unchanged | Swap for 20 min easy zone 2 or skip (`conditioning-hiit.md` §6, as written). HIIT stays due |
+| `SLEEP` or `FATIGUE` | **Loads −5%** on every working set (rounded down to the increment; a load that cannot drop one increment stays and drops its rep target to the window floor instead). **No rep-out, no AMRAP, no maintenance set, no Bone Doubles.** RIR target +1. Rest unchanged. Prehab, warmup ramp unchanged | Swap for 20 min easy zone 2 or skip (`conditioning-hiit.md` §6, as written). HIIT stays due |
 | `SORE` (muscle on today's sheet) | Warmup ramp gets a fourth set at 40% × 8 for the lifts that use that muscle. If the user says *very* sore: also drop the maintenance set and Bone Doubles on those lifts; working sets unchanged | Run it if the modality spares the muscle (bike with sore pecs); otherwise swap per §6 |
 | `SORE` (muscle not on today's sheet) | No change. One line in Session Notes acknowledging it | No change |
 | `ILL`, above the neck only (runny nose, sore throat, no fever) | User's choice, said in one line: skip, or run the day at **deload parameters** (`sbs-progression-rules.md` §6 Deload Week: 50% sets, 65% load, RIR ≥ 4, no AMRAP). A deload-parameter session advances the rotation and is logged; it opens no e1RM thread and advances nothing else | Skip. HIIT stays due |

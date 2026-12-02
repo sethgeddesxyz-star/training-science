@@ -174,7 +174,7 @@ if one exists. About 12–15 min. Prescribed when the opener asks for one, or wh
   One line in Session Notes. The flag changes nothing in state.
 - **Layoff**: more than 14 days since the last bout → drop one rung on each ladder.
 - **Bone Doubles and the primer on the same day** are fine: the primer precedes the ramp,
-  Bone Doubles follow the maintenance set, and the §2 time-limit order decides what is cut.
+  Bone Doubles replace the maintenance set (`bone-loading.md` §2), and the §2 time-limit order decides what is cut.
 
 ---
 

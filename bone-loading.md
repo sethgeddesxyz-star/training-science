@@ -76,7 +76,7 @@ the tally (§5).
 | Strength Wk 2 (4×4 @ 82.5%) | 82.5% | ✅ LIFTMOR-range |
 | Strength Wk 3 (5×3 @ 85%) | 85% | ✅ — the most bone-specific week of the program |
 | Strength Wk 4 (3×2 @ 87.5% + AMRAP @ 85%) | 87.5% | ✅ |
-| Hypertrophy (maintenance 1×4 @ 82.5%) | 82.5%, one set | ❌ one set — see **Bone Doubles** |
+| Hypertrophy (maintenance 1×4 @ 82.5%) | 82.5%, one set | ❌ one set — see **Bone Doubles** (they replace it) |
 | Deload (65%) | — | ❌ by design; not a miss |
 
 **The Strength block is effectively a LIFTMOR block for the deadlift.** No change is needed
@@ -86,18 +86,22 @@ blocks.
 ### Bone Doubles (optional, Hypertrophy blocks only)
 
 On a qualifying axial lift in a Hypertrophy block (currently the **Barbell Deadlift** on gym leg
-day), after the maintenance set add **2 × 3 @ 85% e1RM**, rest 210 s, RIR ≥ 2. Round to the
-equipment increment. That makes the lift's heavy exposure 3 sets at ≥ 82.5%, and it counts as a
-qualifying exposure.
+day), **2 × 3 @ 85% e1RM REPLACE the maintenance set** (revised 2026-12-01, user-approved; they
+were previously added after it). Rest 210 s, RIR ≥ 2. Round to the equipment increment. Two sets
+at 85% are a qualifying exposure (§2), and they carry the heavy strength exposure the maintenance
+set exists for, so the maintenance set is not also prescribed. Why: maintenance + doubles + three
+hypertrophy sets made six deadlift sets, and the doubles took reps from the working sets.
 
-- Performance order: warmup ramp → maintenance set → Bone Doubles → hypertrophy working sets.
+- Performance order: warmup ramp → Bone Doubles → hypertrophy working sets.
 - Rule 5 of `injury-protocols.md` applies: any knee or back sensation ends the doubles and the
   lift.
 - Volume: count at 1.0× like any other working set (§11).
 - **Not on the wave; no e1RM or TM effect.** The doubles run at RIR ≥ 2 and are *not* AMRAPs.
   They can open an e1RM thread only through the normal §2 qualifying-set rules.
-- Time limit: Bone Doubles are the **first thing cut** on a time-limited leg day, before any
-  accessory. They are optional and must never push a programmed lift off the sheet.
+- Time limit: on a time-limited leg day the doubles are the **first thing cut**, before any
+  accessory, and the **maintenance set 1 × 4 @ 82.5% returns in their place** (one set, cheaper
+  than two). They are optional and must never push a programmed lift off the sheet.
+- Skipped or cut doubles leave the lift with its maintenance set, never with neither.
 - Deload: no Bone Doubles.
 
 ---
