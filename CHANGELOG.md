@@ -7,6 +7,17 @@ or clarified rule also carries its own `(added YYYY-MM-DD)` note.
 
 ## Unreleased
 
+- **`isometrics.md` §1: isometrics versus dynamic lifting, and a citation audit
+  (2026-12-02).** New evidence block comparing holds with lifting for muscle size, maximal
+  strength, joint-angle transfer, rate of force development and healthy tendon, plus where
+  holds lose (knee OA function, no eccentric phase, unmeasured load). Holds still never
+  replace a main lift (§7); the only behaviour added is a three-line answer when a user asks
+  whether holds can replace lifting. All 18 existing references verified by DOI; §1 claims
+  narrowed where the papers said less (Edwards: wall squat top for systolic only; Wiles:
+  normotensive men, −4/−3; MacDougall: breath-hold is part of the rise; clinic vs 24-hour
+  readings), Whelton 2018 marked as replaced by the 2025 AHA/ACC guideline, §3 trial
+  intensity corrected to 70–80%, and 30 references added. No section numbers changed.
+
 - **`sbs-progression-rules.md` §6 replacement rule 6: calibration rep-out (2026-11-27).** The
   calibration session of a newly rotated, externally loaded movement ends with a rep-out capped
   at RIR 2; the next load comes from the inverted §2 Epley (reps + 2 > 12 → one increment up,
