@@ -32,6 +32,8 @@ and scores the previous review. That loop, not more rules, is how the program im
       them and prune or tighten `review.md` from what they actually produced.
 - [ ] `scripts/remind.py` fires a reminder whose time falls inside evening quiet hours
       (it only holds early-morning times). Fix or document.
+- [ ] Add a `training-science` row to `~/.claude/references/projects.md`, and note there
+      that `DugTrainerClaude` is now cloned on sethlap.
 - [ ] Candidate cards, if wanted: bands, a prehab hotspot library, rucking, jump rope.
 
 ## History
