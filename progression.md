@@ -23,8 +23,8 @@ thread.
 
 ## 2. Loads and calibration
 
-Round every load to the nearest increment the equipment makes, down on a tie; opening
-estimates and calibrations always round down. A loaded movement with no state is a
+Round every load to the nearest increment the equipment makes, down on a tie. The
+Hypertrophy opening estimate (§5) and calibrations always round down. A loaded movement with no state is a
 **calibration**: conservative load, labelled as such, last set a rep-out capped at RIR 2
 (stop earlier if form breaks). Next load = e1RM from that set, inverted for the next
 session's reps and RIR, rounded down, and never more than +25% in one step. Bodyweight,
@@ -98,6 +98,11 @@ table and is not a §3 fail.
 *An anchor with no valid e1RM* runs the same sets and reps from its banked load, stepping
 by the rep-out: delta <= -2 one increment down, -1 hold, 0 to +2 one up, +3 or more two up.
 Its week 4 rep-out runs at the week 3 load. Record the rep-out's e1RM so it has one next block.
+A lift with no load step to take (bodyweight, a ladder, the last rung of a machine) keeps
+the wave's sets and progresses by its ladder or by reps on the rep-out.
+
+*Coarse equipment.* If a lift's load steps are so wide that the wave's weeks round to the
+same load, run it on the no-e1RM path, or pick a finer-stepped variation at the block open.
 
 Non-anchors in a Strength block: fewer and heavier, about 4-8 sets per muscle a week at
 6-10 reps.
@@ -110,7 +115,10 @@ Non-anchors in a Strength block: fewer and heavier, about 4-8 sets per muscle a 
 - Into Hypertrophy after Strength: opening load = `e1RM / (1 + (reps + 3) / 30)`, rounded
   down, at 7 reps for compounds and 9 for isolation. The week 4 peak load is not a
   hypertrophy working weight. Week 1 confirms the estimate.
-- After any deload: Strength resumes at 97.5% of pre-deload loads, Hypertrophy at 100%.
+- The same block type again after a deload: Strength resumes at 97.5% of pre-deload
+  loads, Hypertrophy at 100%.
+- An anchor variation returning from the Bench opens from 90% of its last e1RM (or last
+  load); the missed-time table is not stacked on top.
 
 ## 6. Reactive deload
 
@@ -157,7 +165,8 @@ days and two after 30.
 
 Compare an anchor's best e1RM of the last 3 weeks with the 3 before: up 0.5% or more is
 progressing; within 2.5% is stalled; lower is regressing. Fewer than 4 of 5 sessions
-attended means not enough data. Response, one step per block: under 4 weeks since a
+attended means not enough data. In a Hypertrophy block the falling RIR target hides
+progress in e1RM, so also count load x reps: more total reps at the same load is progress. Response, one step per block: under 4 weeks since a
 deload, deload; stalled after a recent deload, reset to 90% and rebuild; stalled two
 blocks, change the variation or the rep window at the block open. Most anchors stalled
 across blocks: cut weekly volume 20% if recovery is poor, or add 2-4 sets per muscle if

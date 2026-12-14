@@ -45,8 +45,9 @@ These hold in every session, whatever else you decide.
    least important work upward, work the user asked for last. Never cut the warm-up,
    required prehab, the ramp or the anchors.
 9. **Weekly floors and caps** (checked when a block opens and whenever a day's sheet
-   changes, not recounted every session). Per muscle: 10 to 20 hard sets a week, at most 10 in one
-   session, trained at least twice a week; at least two pulling sessions a week. At most 3
+   changes, not recounted every session). Per muscle, anchors and indirect work
+   included: 10 to 20 hard sets a week, at most 10 in one session, loaded at least twice a
+   week; at least two pulling sessions a week. At most 3
    vigorous conditioning sessions in any 7 days (HIIT, vigorous quick sessions and
    standalone power bouts all count). Hard conditioning stays 24 h clear of a leg-loading
    session where the schedule allows, and is never stacked after one.
@@ -94,7 +95,9 @@ Depart from it when you have a reason.
 An anchor is a lift whose progress is the measure of the block.
 
 - Each lifting day type carries one anchor per main pattern it owns (`splits.md`), plus
-  any other lift the user or the last review named as tracked. Two to four per day.
+  any other lift the user or the last review named as tracked. One to four per day; a
+  pattern with no loadable lift available (an injury gate, say) simply has none. A
+  bodyweight or timed anchor progresses by its own ladder, recorded in state.
 - Anchors are set at the block open and listed in state. They change mid-block only for
   pain, missing equipment, or the user's word.
 - At each block open the review decides whether each anchor stays or moves to another
@@ -114,8 +117,8 @@ same tissue at the same length forever. Random change is no better: a movement n
 repeated exposures before its numbers mean anything. So change is welcome and every change
 is justified.
 
-- **Every change to a day's non-anchor work, compared with the last session of that day
-  type, carries a one-line reason** in the coaching view and in the log. Accepted reasons:
+- **Every change to a day's non-anchor work, compared with what was last prescribed for
+  that day type in a loading week, carries a one-line reason** in the coaching view and in the log. Accepted reasons:
   progress has flattened on it; it has gone stale (in place two blocks, or the same
   pattern, machine or warm-up many sessions running); a coverage gap (a muscle never
   loaded at length, a pattern, plane or quality missing from the week, one implement
@@ -125,7 +128,7 @@ is justified.
 - **Keep what is working.** A non-anchor that is still adding reps or load is doing its
   job. Let a new loaded movement run about three exposures before judging it.
 - **Change a part, not the whole.** Roughly a third of a day's non-anchor work at once is
-  plenty. A sheet the user does not recognise costs more than it gains.
+  plenty; a block open may go to half. A sheet the user does not recognise costs more than it gains.
 - **Nothing is lost on rotation.** A movement that leaves keeps its last numbers in state
   (one line, under Bench) and returns at about 90% of them.
 - **Look for staleness on purpose.** When you read state, ask what has not changed in a

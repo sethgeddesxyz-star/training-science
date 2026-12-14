@@ -59,7 +59,7 @@ No ball: the upper-limb ladder in `bone-loading.md` stands in, under this card's
 
 - Use the current rung at full dose. The coach may use any rung at or below it, and vary the drill within a rung, when there is a reason.
 - Full-body days: one primer, on the day's leg pattern.
-- Short on time: the primer goes before any accessory does.
+- Short on time: the primer is cut before any accessory is.
 - Test fresh, never after lifting: best of 3 broad jumps, from rung 3 on (`benchmarks.md`).
 
 ## Ways to use it

@@ -86,7 +86,7 @@ Sections, in this order (omit any that are empty):
 # Training State
 ## Profile            name, age, ranked goals, locations, units, split, days/week
 ## Preferences        standing user choices and struck suggestions, one line each, dated
-## Block              type · week N of 5 · opened [date] · this week done: [day types] ·
+## Block              block number · type · week N of 5 · opened [date] · this week done: [day types] ·
                       next due: [day type] · HIIT due y/n · last session [date] ·
                       readiness flags (last 4) · rotation position
 ## Open protocols     one block per open pain protocol (`return-to-training.md`), plus any

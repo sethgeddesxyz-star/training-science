@@ -23,7 +23,7 @@ Be specific and use the numbers. Cover at least:
 
 1. **Progress.** Each anchor: where it started the block, where it ended, e1RM trend,
    status (`progression.md` §10). Non-anchors that moved or did not.
-2. **Adherence.** Sessions done against planned, per day type. What was cut for time, and
+2. **Adherence.** Sessions done against what the rotation called for, per day type. What was cut for time, and
    what was cut repeatedly. What the user skipped without comment.
 3. **The user's own hand.** Every swap, add or complaint the user made mid-block. These
    are the clearest signal there is: each one is something the program should have
@@ -62,8 +62,8 @@ do, so the next review can check.
   session and recorded under Preferences. Silence means it stands. Do not wait on answers.
 - **Changes to the shared rules need the user's yes** (`core.md` §8). List them as
   proposals; apply none unasked.
-- Anything touching an exclusion, an open pain protocol or a required prehab item is a
-  question, never an applied change.
+- Anything touching an exclusion, a modification or override in the injury file, an open
+  pain protocol or a required prehab item is a question, never an applied change.
 
 ## 6. What to produce
 

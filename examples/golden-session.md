@@ -73,18 +73,18 @@ Band Pull-apart — 15
 Band External Rotation — 12/side
 
 WARMUP
-DB Bench Press — Set 1 — 15 lb — 8
-DB Bench Press — Set 2 — 15 lb — 5
-DB Bench Press — Set 3 — 20 lb — 5
-DB Bench Press — Set 4 — 30 lb — 3
+DB Bench Press — 15 lb — 8
+DB Bench Press — 15 lb — 5
+DB Bench Press — 20 lb — 5
+DB Bench Press — 30 lb — 3
 
-Chest-Supported DB Row — Set 1 — 15 lb — 5
-Chest-Supported DB Row — Set 2 — 20 lb — 5
-Chest-Supported DB Row — Set 3 — 30 lb — 3
+Chest-Supported DB Row — 15 lb — 5
+Chest-Supported DB Row — 20 lb — 5
+Chest-Supported DB Row — 30 lb — 3
 
-DB Romanian Deadlift — Set 1 — 20 lb — 5
-DB Romanian Deadlift — Set 2 — 25 lb — 5
-DB Romanian Deadlift — Set 3 — 35 lb — 3
+DB Romanian Deadlift — 20 lb — 5
+DB Romanian Deadlift — 25 lb — 5
+DB Romanian Deadlift — 35 lb — 3
 
 WORKING
 DB Bench Press — R2m30s
