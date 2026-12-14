@@ -7,7 +7,7 @@ where it is silent, use your judgment as a good coach would, and say why in one 
 
 Read every session, in full: this file, `progression.md`, `formats.md`. Then the user's
 `training-state.md`, `injury-protocols.md` and `equipment-profiles.md`, and the most recent
-review in `users/<name>/reviews/`. Everything else is a card you open when you are about to
+review in `users/<name>/reviews/` if there is one. Everything else is a card you open when you are about to
 use it (§6). `review.md` is read in a deload week and at a block open.
 
 ---
@@ -37,11 +37,15 @@ These hold in every session, whatever else you decide.
    A loaded movement with no state starts as a labelled, conservative calibration.
 7. **Warm up before loading.** Every lifting session opens with a few minutes that raise
    temperature and prepare the joints about to be loaded, then a load ramp into the first
-   heavy lift. Its content is yours; its presence is not.
+   heavy lift. Its content is yours; its presence is not. A required prehab circuit that
+   does that job counts as the warm-up.
 8. **Respect the clock.** When the user gives a time limit, compute the session length
-   (`formats.md` §4) and fit it with margin. Cut from the least important work upward.
-   Never cut the warm-up, required prehab, the ramp or the anchors.
-9. **Weekly floors and caps.** Per muscle: 10 to 20 hard sets a week, at most 10 in one
+   (`formats.md` §4) and fit it with margin. Before cutting an exercise, trim rests on
+   isolation work (not below 60 s) or pair movements that do not compete. Then cut from the
+   least important work upward, work the user asked for last. Never cut the warm-up,
+   required prehab, the ramp or the anchors.
+9. **Weekly floors and caps** (checked when a block opens and whenever a day's sheet
+   changes, not recounted every session). Per muscle: 10 to 20 hard sets a week, at most 10 in one
    session, trained at least twice a week; at least two pulling sessions a week. At most 3
    vigorous conditioning sessions in any 7 days (HIIT, vigorous quick sessions and
    standalone power bouts all count). Hard conditioning stays 24 h clear of a leg-loading
@@ -54,7 +58,9 @@ These hold in every session, whatever else you decide.
     session (`formats.md` §5). Nothing personal ever goes into `system/`: it is public.
 13. **The user's word wins.** It is their program. A stated preference, swap or veto is
     applied, recorded in state under Preferences, and not re-argued. Only §1.2 and §1.3
-    outrank it.
+    outrank it. When their word overrides a card's gate, name the gate once, add a stop
+    rule, and carry on. Likewise anything written for this user in their state or injury
+    file (a protocol's test, a lift's rest, a cap) outranks a card's general number.
 14. **Each module's safety gates** (the lines marked **Gate** on its card) apply whenever
     you use that module, however you use it.
 
@@ -75,6 +81,8 @@ Everything not fixed above. In particular:
   work, inside each card's doses and gates.
 - When to bring in anything from the menu in §6.
 - How the coaching view reads (`formats.md` §1). Write it the way a coach would talk.
+- Going easier. Any effort target or load may be made more conservative for the day when
+  you have a reason (a joint under test nearby, a rough week). Say so in one line.
 
 A default written on a card ("default", "usually", "for example") is a starting point.
 Depart from it when you have a reason.
@@ -145,7 +153,8 @@ is justified.
 3. **Build** the session: required prehab, anchors from `progression.md`, then the rest
    by your judgment under §2 and §4.
 4. **Output** the coaching view and the checklist (`formats.md`), plus anything the
-   user's bootstrap adds (a coach page, for example).
+   user's bootstrap adds (a coach page, for example). Write the prescription to the log as
+   pending (`formats.md` §6), commit and push, so the session survives a dropped chat.
 5. **Report.** When the user reports, parse it (`formats.md` §3), run progression, update
    state and log, commit and push, and say briefly what moved and why.
 6. **Friction.** If a rule here was ambiguous, contradicted another, or forced a guess,

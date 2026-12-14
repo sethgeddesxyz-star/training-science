@@ -22,7 +22,7 @@ Keep it short enough to read on a phone between the car and the gym.
 ## 2. Checklist
 
 A fenced code block the user copies, annotates and pastes back. Nothing in it but lines to
-perform. Fixed rules:
+perform. Square brackets below are placeholders, not literal characters. Fixed rules:
 
 - First line: `[YYYY-MM-DD] — [Location] ([Day type]) — [Block] Wk [N]/[Total]`.
 - Section headers on their own line, in performance order, from this set: `GENERAL`,
@@ -37,7 +37,9 @@ perform. Fixed rules:
 - Rest once per exercise, on its own line above that exercise's sets: `[Exercise] — R2m30s`.
 - A blank line between exercises.
 - Unilateral work is one line with `/side` or `/leg`.
-- Prehab and circuits run as rounds: a `ROUND 1` / `ROUND 2` subheading, one line per item.
+- Prehab and circuits run as rounds: a `ROUND 1` / `ROUND 2` subheading, one line per
+  item, `[Item] — [reps]`. Two paired exercises stay as two ordinary blocks; say they are
+  paired in the coaching view.
 - Rep-outs: `[Lift] — Set [n] (rep-out, RIR 1) — [load] — [target]+`.
 - Timed or on-the-minute blocks are one line per block, and the user appends the count
   done: `EMOM 10 — 10 swings/min — 53 lb — 10/10`.
@@ -87,12 +89,13 @@ Sections, in this order (omit any that are empty):
 ## Block              type · week N of 5 · opened [date] · this week done: [day types] ·
                       next due: [day type] · HIIT due y/n · last session [date] ·
                       readiness flags (last 4) · rotation position
-## Open protocols     one block per open pain protocol (`return-to-training.md`)
+## Open protocols     one block per open pain protocol (`return-to-training.md`), plus any
+                      question still waiting on the user's answer
 ## Required prehab    by day type: the items the injury file requires
 ## Anchors            by day type; per lift, at most 3 lines:
                       name · variation since [block] · load x sets x reps (or wave week) ·
-                      e1RM · window · failCount/stallCounter · next: [prescription] ·
-                      last: [date] [result]
+                      e1RM · window · rest · failCount/stallCounter · next: [prescription]
+                      · last: [date] [result]
 ## Rotation           by day type: current non-anchors, same line shape, plus entered [date]
 ## Changes this block dated one-liners: what changed, the reason (reset at each review)
 ## Conditioning       HIIT: last 3 sessions (format, machine, output), HRmax, screen answered
