@@ -10,14 +10,14 @@ Active injury/limitation flags and their rules. Check this EVERY time you genera
 
 ### Right shoulder — old impingement (2023), no current pain
 
-- **Status**: always-active flag; no open Pain Response Protocol.
+- **Status**: always-active flag. Open pain protocols are tracked in `training-state.md`
+  under Open protocols.
 - **Exclusions**: Barbell Overhead Press, Dips, behind-the-neck anything.
-- **Modifications**: vertical push stays on Seated DB Overhead Press regardless of the
-  implement tier (`sbs-progression-rules.md` §6 shoulder flag exception). Pressing stops
-  at the first pinch; "pinch" counts as a pain report.
-- **Required prehab** (every lifting day, 2 rounds):
-  - Band Pull-apart — 15
-  - Band External Rotation — 12/side
+- **Modifications**: vertical push stays on Seated DB Overhead Press (dumbbells, never a
+  barbell). Pressing stops at the first pinch; "pinch" counts as a pain report.
+- **Prehab** (every lifting day, 2 rounds):
+  - Band Pull-apart, 15: **required** (Sam's request)
+  - Band External Rotation, 12/side: **required** (Sam's request)
 
 ---
 

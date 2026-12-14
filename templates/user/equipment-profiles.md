@@ -13,8 +13,8 @@ Training locations. The user names the location at the start of each session.
 | Equipment | Details |
 |-----------|---------|
 | Dumbbells | (pairs available, e.g. 5, 10, 15 … lb) |
-| Kettlebells | (each bell, e.g. 26, 35, 53 lb; singles or pairs — `system/kettlebell.md` §2) |
-| Suspension trainer | (TRX / rings; anchor: door, beam, tree; floor marks taped? — `system/suspension-trainer.md` §2) |
+| Kettlebells | (each bell, e.g. 26, 35, 53 lb; singles or pairs — `system/kettlebell.md`) |
+| Suspension trainer | (TRX / rings; anchor: door, beam, tree; floor marks taped? — `system/suspension-trainer.md`) |
 | Pull-up bar | |
 | Bands | (light / medium / heavy) |
 | Bench / box | (box heights) |
@@ -24,7 +24,8 @@ Training locations. The user names the location at the start of each session.
 
 - **Dumbbells**: snap to the nearest available pair. Heaviest pair = ceiling.
 - **Kettlebells**: next bell up is usually +8–9 lb (+4 kg); use the extended rep windows
-  in `system/kettlebell.md` §2 and the §3 forced-increment exception.
+  in `system/kettlebell.md` and the `system/progression.md` §3 exception for a forced
+  step of 25% or more.
 - **Straps**: load is a floor mark, not a weight; one mark ≈ +5–8% bodyweight.
 
 ---

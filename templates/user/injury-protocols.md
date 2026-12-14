@@ -8,7 +8,14 @@ Active injury/limitation flags and their rules. Check this EVERY time you genera
 
 ## Active Flags
 
-(none yet — for each flag record: status, exclusions, modifications, required prehab)
+(none yet: for each flag record status, exclusions, modifications and prehab)
+
+Mark every prehab item as one of:
+
+- **required**: a clinician prescribed it, or the user asked for it. Always on the sheet,
+  before loading, exactly as written. Never swapped.
+- **general**: useful but not prescribed. The coach may swap it for an equivalent drill
+  that does the same job.
 
 ---
 

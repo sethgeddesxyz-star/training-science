@@ -5,7 +5,39 @@ pin by name (`git -C system checkout v1.1`), and each entry says what changed fo
 trainer's behaviour. Dates are the day the rule landed. Inside the rule files, every added
 or clarified rule also carries its own `(added YYYY-MM-DD)` note.
 
-## Unreleased
+## v2.0 - 2026-12-14
+
+A rewrite, not an increment. The rulebook went from about 490 KB of procedure to a short
+core plus cards, and the trainer went from "deterministic engine" to "coach with a few
+fixed rules".
+
+- **Read every session:** `core.md` (what is fixed, what is the coach's call, the menu),
+  `progression.md` (the arithmetic, applied exactly to anchors), `formats.md` (checklist,
+  report parsing, state and log shapes). These replace `operating-protocol.md`,
+  `output-format.md`, `reporting-protocol.md`, `sbs-progression-rules.md`, `readiness.md`,
+  `warmup-and-mobility.md` and `modality-rotation.md`.
+- **Anchors and everything else.** Two to four tracked lifts per day type stay for the
+  block and progress by the book. All other work is the coach's to choose and to change,
+  mid-block included, and every change carries a one-line reason.
+- **Modules are cards.** Each keeps its gates, doses and ladders and loses its scripts.
+  Fixed cycles (HIIT A-B-A-C, fixed machine alternation, fixed warm-up lists, fixed
+  kettlebell and strap templates) are now defaults. Any card may be woven into a normal
+  session in a small dose. `aerobic-base.md` and `aerobic-heart-rate.md` merged into
+  `aerobic.md`.
+- **Block review** (`review.md`). Every block closes with a written review and opens with
+  its suggestions already applied, on a page the user can veto line by line. Each review
+  scores the one before it. The Weekly Snapshot is gone; the review replaces it.
+- **State holds current values only** (`formats.md` section 5). History lives in the log;
+  closed blocks move to `users/<name>/archive/`.
+- **Research summaries and references** moved to `evidence/`, which is not read in session.
+- **Migrating a personal repo:** replace the bootstrap with
+  `templates/personal-repo/CLAUDE.md`, reshape `training-state.md` to the new template
+  (archive the old one), then `git submodule update --remote system`. To stay on the old
+  rules, pin `v1.5`.
+
+## v1.5 - 2026-12-02
+
+The last v1. Everything that was listed as unreleased after v1.4:
 
 - **`isometrics.md` §1: isometrics versus dynamic lifting, and a citation audit
   (2026-12-02).** New evidence block comparing holds with lifting for muscle size, maximal
