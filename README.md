@@ -37,7 +37,7 @@ suspension-trainer.md   straps and rings by body angle
 bodyweight-ladders.md   bodyweight progressions
 mcgill-pullups.md       max-intent pull-up singles
 quick-sessions.md       4 to 20 minute sessions
-benchmarks.md           an equipment-free scorecard every 8 weeks
+benchmarks.md           a scorecard every 8 weeks that names one gap to work on
 return-to-training.md   the way back after a pain flag
 reminders.md            opt-in phone reminders (scripts/remind.py sends them)
 

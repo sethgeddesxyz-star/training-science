@@ -6,9 +6,14 @@
   mortality better than systolic blood pressure across 17 countries, about 16% higher risk
   per 5 kg lower (Leong 2015, PURE). Muscular strength in general carries the same
   relationship (García-Hermoso 2018 meta-analysis). The ability to stand on one leg for
-  10 s (Araujo 2022), to sit down to and rise from the floor without hands (Brito 2014),
-  and push-up capacity (Yang 2019: 40+ push-ups vs fewer than 10, 96% lower cardiovascular
-  events over 10 years in active men) all carry independent prognostic weight.
+  10 s (Araujo 2022) and to sit down to and rise from the floor without hands (Brito 2014)
+  also track with mortality.
+- **Push-ups are a marker, not a proven cause.** In 1,104 active male firefighters (mean age
+  about 40), more than 40 push-ups against 0-10 went with 96% fewer cardiovascular events over 10 years (Yang
+  2019), but there were 37 events in all and one in the top group, the low group was about 13
+  years older, and after adjusting for age and BMI the top-group result was no longer
+  significant (HR 0.14, 0.02-1.22). The authors say it is not shown to be an independent
+  predictor. Protocol differed too: metronome at 80 beats/min.
 - **Cardiorespiratory fitness is the strongest of them.** Each 1-MET rise in measured
   fitness cuts all-cause mortality by about 13% (Kodama 2009), with no upper limit found
   in 122,007 patients (Mandsager 2018). Field estimates (Cooper 1968; Kline 1987) are
@@ -17,6 +22,23 @@
   1999), one-leg stance (Springer 2007), Timed Up and Go (Shumway-Cook 2000) and grip
   (Dodds 2014; EWGSOP2 cut-points, Cruz-Jentoft 2019) each have published bands, so a
   result can be placed, once, without interpretation.
+- **Where the strength-check bands come from** (searched 2026-12-19, prompted by a popular
+  social-media "over 40" test list).
+  - Push-up: Golding 1986 (YMCA), read from a secondary table; men 40-49: over 34 excellent,
+    28-34 good, 21-27 above average, 11-20 average, 6-10 below. A second table (McArdle 2000)
+    runs higher: over 39, 30-39, 20-29, 12-19.
+  - Plank: Strand 2014, 194 college men: 10th percentile 62 s, 20th 79, 30th 89, 50th 110, 80th 157,
+    90th 201. No norms by age found, so an older adult is compared with 20-year-olds.
+  - Squat to a chair: Antonetti 1999, a fitness book; men 40-49: over 29 excellent, 27-29 good,
+    21-23 average, under 15 very poor. No validation study found.
+  - Pull-up: no adult population norms found. USMC scoring, men 41-45: 20 for maximum; a minimum of
+    5 from secondary sources.
+  - Dead hang and half-bodyweight carry: no peer-reviewed norms found. Popular tables disagree
+    and cite no data.
+- **Test error.** Timed push-ups and a modified pull-up both had a minimal detectable change
+  of 2 reps (Negrete 2010, short timed versions). Plank repeatability was lower than push-up
+  (same-rater ICC 0.87 against 0.97; Chalmers 2023, conference abstract). The card's "real change"
+  thresholds are judgment calls set above those figures.
 - **Retests are only as good as their conditions.** Learning effects and day-to-day noise
   swamp small changes; a meaningful change is one larger than the test's own error, which
   needs the same test, order, warm-up, time of day and rest state every time (Hopkins
@@ -51,6 +73,18 @@ Prognostic tests
   treadmill testing. *JAMA Netw Open* 1(6):e183605. doi:10.1001/jamanetworkopen.2018.3605
 
 Protocols and norms
+- Strand SL, Hjelm J, Shoepe TC, Fajardo MA. 2014. Norms for an isometric muscle endurance
+  test. *J Hum Kinet* 40:93–102. doi:10.2478/hukin-2014-0011
+- Golding LA, Myers CR, Sinning WE. 1986. *Y's Way to Physical Fitness*, 3rd ed. Tables read
+  at brianmac.co.uk/pressuptst.htm, which also carries McArdle 2000, *Essentials of Exercise
+  Physiology*.
+- Antonetti V. 1999. *Total Fitness*. Table read at
+  topendsports.com/testing/tests/home-squat.htm
+- US Marine Corps. MCO 6100.13A, pull-up scoring tables. fitness.marines.mil
+- Negrete RJ, et al. 2010. Reliability, minimal detectable change, and normative values for
+  tests of upper extremity function and power. *J Strength Cond Res*.
+- Chalmers, et al. 2023. Validity, sensitivity, and reliability of remotely administered
+  push-up and plank tests. *Int J Exerc Sci* conference proceedings 8(11).
 - Cooper KH. 1968. A means of assessing maximal oxygen intake: correlation between field
   and treadmill testing. *JAMA* 203(3):201–204. doi:10.1001/jama.1968.03140030033008
 - Kline GM, Porcari JP, Hintermeister R, et al. 1987. Estimation of VO2max from a one-mile

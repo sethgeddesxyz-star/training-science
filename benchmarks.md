@@ -1,37 +1,51 @@
 # Benchmarks (card)
 
-One equipment-free scorecard, retaken on a fixed clock, so the user can see the whole
-person move over time. It reports and trends. It decides nothing.
+One scorecard, retaken on a fixed clock, so the user can see the whole person move over
+time and see where the gaps are. It never sets a load. It may hand the block review one gap.
 
 ## Gates
 
-- **Gate:** A result never changes a load, rung, window, block or target.
+- **Gate:** A result never changes a load, rung, window, block or target. Its only way into the program is one gap suggestion in the block review (see Gaps).
 - **Gate:** Never in Strength week 4, never within 48 h after HIIT, never on a readiness flag (a flag defers the whole card).
 - **Gate:** A test on a joint under an open pain protocol is deferred, not substituted. The rest of the card runs.
 - **Gate:** Broad jump only with no knee, ankle or foot protocol open, and only if the user already jumps or the power card has cleared it.
+- **Gate:** Strength checks: one all-out set each, ended at the first rep or second that loses form, never ground out. The check replaces that day's deload sets for the same pattern; it is not added on top.
+- **Gate:** Farmer carry is deferred under an open back protocol; bodyweight squat, chair stand and sit and rise under an open knee protocol or while the user reports knee pain in deep bending.
 - **Gate:** A sensation ends that test and is a pain report. A test cut short or refused is "not taken", never a miss. No attempt beyond the stated count.
 - **Gate:** The test order below is fixed, with the same warm-up, time of day and equipment each time. Retests are only comparable that way.
 - **Gate:** A flag only asks a question. A norm band is one line, once, never advice.
-- **Gate:** Ask sex or bodyweight only if a norm band actually being shown needs it; "prefer not" means the trend alone.
+- **Gate:** Ask sex only if a norm band being shown needs it, and bodyweight only for that or for the strength checks; "prefer not" means the trend alone.
 
 ## Protocol
 
-Every 8 weeks, in a deload week (the first one at or after the due date). The baseline is
-spread over the first two sessions. If the next deload is more than 2 weeks past due, run
-it on a rest day. Overdue is not a miss.
+Every 8 weeks, in a deload week (the first one at or after the due date, so with 5-week
+blocks it is usually every second deload). The baseline is spread over that week's sessions.
+If the next deload is more than 2 weeks past due, run it on a rest day. Overdue is not a miss.
 
-Strength and balance set, one session of 25-30 min after a short warm-up, in this order:
+**Function and balance set**, one session of 15-20 min after a short warm-up, in this order:
 
 | # | Test | Protocol | Result |
 |---|---|---|---|
 | 1 | One-leg stance, eyes open | shoes off, arms free, best of 3 per side, stop at 60 s | s, each side |
 | 2 | Standing broad jump (if cleared) | best of 3, toe line to nearest heel, landing stuck | in |
-| 3 | Grip | dynamometer: standing, elbow straight, best of 3 per hand, 15 s between. Without one: dead hang, overhand, one attempt | kg per hand, or s |
-| 4 | Push-up max | strict and continuous at the current ladder step; stop at the first failed or ugly rep | reps at step |
-| 5 | 30-s chair stand | standard chair, arms crossed, full stand and full sit | reps |
-| 6 | Sit and rise (optional) | from standing, sit on the floor and stand up; start at 10, minus 1 per hand, knee, forearm or side of leg used, minus 0.5 per wobble | 0-10 |
+| 3 | Grip (if there is a dynamometer) | standing, elbow straight, best of 3 per hand, 15 s between | kg per hand |
+| 4 | 30-s chair stand | standard chair, arms crossed, full stand and full sit | reps |
+| 5 | Sit and rise (optional) | from standing, sit on the floor and stand up; start at 10, minus 1 per hand, knee, forearm or side of leg used, minus 0.5 per wobble | 0-10 |
 
-On a separate day, at least 24 h from that set and from any leg session:
+**Strength checks**, spread over the deload's lifting days, right after warm-up and prehab.
+Rest at least 5 min between two checks on one day. Full-body or upper/lower splits keep the
+pairs and the order.
+
+| Day | Test | Protocol | Result |
+|---|---|---|---|
+| Push, 1st | Push-up max | floor push-up, chest to a fist off the floor, full lockout, hips level, no pause over 1 s; if there is no clean floor rep, the current ladder step | reps (and step) |
+| Push, 2nd | Plank | forearms, elbows under shoulders, straight line; ends at the second form cue; stop at 180 s | s |
+| Legs, 1st | Bodyweight squat max | to the same box or chair every time, thighs about parallel, light touch, full stand, steady tempo; stop at 50 | reps |
+| Legs, 2nd | Farmer carry | half of today's bodyweight in total, a quarter per hand, nearest bells, upright walk; stop at 120 s | s at load |
+| Pull, 1st | Pull-up max | dead hang, chin over the bar, no kip. At 0: log 0, then reps at the lightest machine or band assist | reps |
+| Pull, 2nd | Dead hang | overhand, straight arms, no swing, no straps; stop at 120 s | s |
+
+**Aerobic and e1RM**, on a separate day, at least 24 h from those sets and from any leg session:
 
 | Test | Protocol (one option, chosen once, same every time) | Result |
 |---|---|---|
@@ -40,13 +54,39 @@ On a separate day, at least 24 h from that set and from any leg session:
 
 - The aerobic test takes that week's hard-conditioning slot and counts toward the weekly cap.
 - Active modules add their own tests in the same session: four-stage balance and Timed Up and Go after test 1, seated chest throw after test 2, kettlebell standards in the deload kettlebell session. Their protocols are on their own cards. No test is taken twice in a cycle.
-- A change of push-up step breaks that row's trend: note it.
+- A change of push-up step, squat box, carry load or bar breaks that row's trend: note it. Log bodyweight on every card: push-ups, pull-ups and hangs move with it.
+- A test held to its stop twice in a row is finished as a test: make it harder (carry: heavier; squat: a slower count) and start a new baseline.
 
 ## Reading the card
 
 - Every row shows the result, the change since the last card and the change since baseline.
-- **Flag:** a strength-type result (tests 2-5, aerobic, e1RM) more than 10% below the last card, or a balance result more than 25% below, with no layoff, readiness flag or protocol in between. Ask one question: retest in 2 weeks, or leave it?
-- Bands worth one line: one-leg stance under 10 s; sit and rise under 8; grip under 27 kg (men) or 16 kg (women); aerobic under 8 METs low, 8-10 moderate, over 10 high (12-min distance: VO2max = (metres - 504.9) / 44.73; METs = VO2max / 3.5). Dead hang, broad jump and e1RM trend only.
+- **Real change:** at least 3 reps or 10%, whichever is larger (pull-ups: 2 reps), or 15% on a timed hold. Anything smaller reads "no clear change". Working thresholds, set a little above published test error.
+- **Flag:** a strength-type result (jump, grip, chair stand, strength checks, aerobic, e1RM) more than 10% below the last card and past the real-change threshold, or a balance result more than 25% below, with no layoff, readiness flag or protocol in between. Ask one question: retest in 2 weeks, or leave it?
+- Bands worth one line: one-leg stance under 10 s; sit and rise under 8; grip under 27 kg (men) or 16 kg (women); aerobic under 8 METs low, 8-10 moderate, over 10 high (12-min distance: VO2max = (metres - 504.9) / 44.73; METs = VO2max / 3.5). Broad jump and e1RM trend only.
+
+### Strength-check bands (men)
+
+The push-up row has published age norms, and they are old. Treat every other row as a landmark
+to aim at, and say so. Women: trend alone until sourced norms are added here.
+
+| Test | Low | Middle | Strong | Trust |
+|---|---|---|---|---|
+| Push-up, 30-39 | under 13 | 13-33 | 34+ | fair: published age norms (1986) |
+| Push-up, 40-49 | under 11 | 11-27 | 28+ | fair: same |
+| Push-up, 50-59 | under 9 | 9-24 | 25+ | fair: same |
+| Plank | under 60 s | 60-109 s | 110+ s | fair: measured, but in college men (median 110 s) |
+| Squat to box, 40-49 | under 21 | 21-26 | 27+ | weak: one fitness book, no study |
+| Pull-up | 0 | 1-9 | 10+ | weak: coaching landmark; US Marines aged 41-45 need about 5 to pass, 20 for full marks |
+| Dead hang | under 20 s | 20-59 s | 60+ s | none: coaching landmark, no published norms |
+| Farmer carry, half bodyweight | under 40 s | 40-59 s | 60+ s | none: coaching landmark, no published norms |
+
+## Gaps
+
+- A gap is a row in Low, or the row furthest behind the others when none is Low, or a row with a real drop. Also compare pairs: push-ups Strong with pull-ups Low is a pulling gap; pull-ups held back by a Low hang is a grip gap.
+- Name at most **one** gap per card, and say how far to trust its band. A deferred row is "unknown", not a gap.
+- The block review turns it into one numbered suggestion: 2-3 short sub-maximal doses a week of that quality for the next block, stopping 2 or more reps (or about a third of the hold) short of the max, swapped in for an accessory rather than added. The user can strike it like any other.
+- Train the quality, not the test: the full max is done only on the card.
+- The next card scores the suggestion: closed, moving, or not working (then change the method).
 
 ## Defaults
 
@@ -61,4 +101,5 @@ On a separate day, at least 24 h from that set and from any leg session:
 ## State
 
 Under Modules: aerobic option, grip option, next due date, and one table: test, baseline,
-last card, this card.
+last card, this card, plus the open gap and what is being done about it. Deferred rows are
+listed with what they wait for.

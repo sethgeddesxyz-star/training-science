@@ -49,7 +49,8 @@ Turn the findings into suggestions for the next block, each with its reason:
 - Non-anchors: what leaves, what enters, what returns from the Bench.
 - One or two things from the menu to bring in, or to take out.
 - Structure: session length, order, split, conditioning mix, if the block showed a problem.
-- Scorecard, reminders: whether one is due or wanted.
+- Scorecard: whether one is due; if one was taken, its one named gap becomes a numbered
+  suggestion, and the last card's gap is scored (`benchmarks.md`). Reminders: whether wanted.
 - Rule changes, if any friction was real.
 
 Prefer a few changes that matter over many that do not. Say what you expect each one to

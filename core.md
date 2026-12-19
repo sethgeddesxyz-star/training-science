@@ -188,7 +188,7 @@ an accessory), run as a session of its own, or used for a deload-week change of 
 | `bodyweight-ladders.md` | Push-up, pull-up, squat, hinge and core ladders | No load available, or a ladder is in state |
 | `mcgill-pullups.md` | Max-intent pull-up singles | Strength blocks with a pull-up in state |
 | `quick-sessions.md` | 4 to 20 minute sessions | A short window, travel, a reminder fired |
-| `benchmarks.md` | An equipment-free scorecard every 8 weeks | A card is due, "how am I doing", the block review |
+| `benchmarks.md` | A scorecard every 8 weeks: strength checks, balance, aerobic; names one gap | A card is due, "how am I doing", the block review |
 | `return-to-training.md` | The way back after a pain flag | Any pain protocol not closed |
 | `reminders.md` | Opt-in phone reminders | The user asks, or the block review |
 

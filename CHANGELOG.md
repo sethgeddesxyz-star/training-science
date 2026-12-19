@@ -5,6 +5,19 @@ pin by name (`git -C system checkout v1.1`), and each entry says what changed fo
 trainer's behaviour. Dates are the day the rule landed. Inside the rule files, every added
 or clarified rule also carries its own `(added YYYY-MM-DD)` note.
 
+## v2.1 - 2026-12-19
+
+- **Scorecard strength checks** (`benchmarks.md`). Push-up, plank, bodyweight squat, farmer
+  carry, pull-up and dead hang, one all-out set each, spread over the deload's push, legs and
+  pull days in place of that day's matching sets. Replaces the old single push-up row and the
+  dead-hang stand-in for grip.
+- **Gaps.** Each card names at most one gap; the block review turns it into one strikeable
+  suggestion and the next card scores it. A result still never sets a load.
+- **Bands carry a trust label**, since most popular numbers for these tests have no study behind
+  them. A "real change" threshold keeps day-to-day noise from reading as progress.
+- `evidence/benchmarks.md`: sources for the bands; the push-up and heart-disease claim toned
+  down to what the study supports.
+
 ## v2.0 - 2026-12-14
 
 A rewrite, not an increment. The rulebook went from about 490 KB of procedure to a short
