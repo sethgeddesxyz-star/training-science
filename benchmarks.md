@@ -64,21 +64,25 @@ pairs and the order.
 - **Flag:** a strength-type result (jump, grip, chair stand, strength checks, aerobic, e1RM) more than 10% below the last card and past the real-change threshold, or a balance result more than 25% below, with no layoff, readiness flag or protocol in between. Ask one question: retest in 2 weeks, or leave it?
 - Bands worth one line: one-leg stance under 10 s; sit and rise under 8; grip under 27 kg (men) or 16 kg (women); aerobic under 8 METs low, 8-10 moderate, over 10 high (12-min distance: VO2max = (metres - 504.9) / 44.73; METs = VO2max / 3.5). Broad jump and e1RM trend only.
 
-### Strength-check bands (men)
+### Strength-check bands
 
-The push-up row has published age norms, and they are old. Treat every other row as a landmark
-to aim at, and say so. Women: trend alone until sourced norms are added here.
+Measured averages are what people that age scored. The Low and Strong cut-offs are this card's
+own round numbers around them, not published ranks. Rows marked none are coaching landmarks. An
+age or sex with no row gets the trend alone.
 
 | Test | Low | Middle | Strong | Trust |
 |---|---|---|---|---|
-| Push-up, 30-39 | under 13 | 13-33 | 34+ | fair: published age norms (1986) |
-| Push-up, 40-49 | under 11 | 11-27 | 28+ | fair: same |
-| Push-up, 50-59 | under 9 | 9-24 | 25+ | fair: same |
-| Plank | under 60 s | 60-109 s | 110+ s | fair: measured, but in college men (median 110 s) |
-| Squat to box, 40-49 | under 21 | 21-26 | 27+ | weak: one fitness book, no study |
-| Pull-up | 0 | 1-9 | 10+ | weak: coaching landmark; US Marines aged 41-45 need about 5 to pass, 20 for full marks |
-| Dead hang | under 20 s | 20-59 s | 60+ s | none: coaching landmark, no published norms |
-| Farmer carry, half bodyweight | under 40 s | 40-59 s | 60+ s | none: coaching landmark, no published norms |
+| Push-up, men 30-39 | under 13 | 13-33 | 34+ | fair: published age norms (1986) |
+| Push-up, men 40-49 | under 10 | 10-24 | 25+ | fair: Canadian (CSEP) rating bands; older US tables run higher |
+| Push-up, men 50-59 | under 9 | 9-24 | 25+ | fair: published age norms (1986) |
+| Knee push-up, women 50-59 | under 7 | 7-10 | 11+ | fair: CSEP rating bands |
+| Plank, men 40-59 | under 60 s | 60-119 s | 120+ s | good: measured, average 117 s |
+| Plank, women 40-59 | under 40 s | 40-84 s | 85+ s | good: measured, average 82 s |
+| Squat, men 45-49 | under 20 | 20-39 | 40+ | good: measured, average 33 (stopped at 50) |
+| Squat, women 50-54 | under 5 | 5-19 | 20+ | good: measured, average 14 (stopped at 50) |
+| Pull-up, men | 0 | 1-9 | 10+ | weak: coaching landmark; US Marines aged 41-45 need about 5 to pass, 20 for full marks |
+| Dead hang, men | under 20 s | 20-59 s | 60+ s | none: coaching landmark, no published norms |
+| Farmer carry, half bodyweight, men | under 40 s | 40-59 s | 60+ s | none: coaching landmark, no published norms |
 
 ## Gaps
 

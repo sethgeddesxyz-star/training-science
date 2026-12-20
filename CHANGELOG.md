@@ -5,6 +5,12 @@ pin by name (`git -C system checkout v1.1`), and each entry says what changed fo
 trainer's behaviour. Dates are the day the rule landed. Inside the rule files, every added
 or clarified rule also carries its own `(added YYYY-MM-DD)` note.
 
+## v2.2 - 2026-12-19
+
+- **Scorecard bands from measured adults.** Plank (men and women 40-59) and squat (men 45-49, women
+  50-54) now rest on population and workplace studies instead of college students and a fitness
+  book. Push-up bands for men 40-49 and knee push-ups for women 50-59 follow CSEP-PATH.
+
 ## v2.1 - 2026-12-19
 
 - **Scorecard strength checks** (`benchmarks.md`). Push-up, plank, bodyweight squat, farmer

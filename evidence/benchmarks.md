@@ -28,9 +28,15 @@
     28-34 good, 21-27 above average, 11-20 average, 6-10 below. A second table (McArdle 2000)
     runs higher: over 39, 30-39, 20-29, 12-19.
   - Plank: Strand 2014, 194 college men: 10th percentile 62 s, 20th 79, 30th 89, 50th 110, 80th 157,
-    90th 201. No norms by age found, so an older adult is compared with 20-year-olds.
-  - Squat to a chair: Antonetti 1999, a fitness book; men 40-49: over 29 excellent, 27-29 good,
-    21-23 average, under 15 very poor. No validation study found.
+    90th 201. Hong Kong 2021-22 survey, ages 40-59:
+    men 117.3 s (SD 69.5, n=965), women 81.8 s (SD 60.0, n=1,879); volunteers, not a random sample.
+  - Push-up, CSEP-PATH 2019: men 40-49 under 10 needs improvement, 10-12 fair, 13-16 good, 17-24
+    very good, 25+ excellent; women 50-59 (knees) 0-1, 2-6, 7-10, 11-20, 21+.
+  - Grip, if there is a dynamometer: Tomkinson 2025, 2.4 million adults; median men 45-49 47.6 kg,
+    women 50-54 28.2 kg.
+  - Squat to thighs horizontal, stopped at 50: Alaranta 1994, Finnish city employees; mean (SD) men
+    40-44 38 (13), 45-49 33 (13); women 45-49 22 (13), 50-54 14 (11). Replaces a 1999 fitness-book
+    table that had "excellent" near the measured average.
   - Pull-up: no adult population norms found. USMC scoring, men 41-45: 20 for maximum; a minimum of
     5 from secondary sources.
   - Dead hang and half-bodyweight carry: no peer-reviewed norms found. Popular tables disagree
@@ -78,8 +84,13 @@ Protocols and norms
 - Golding LA, Myers CR, Sinning WE. 1986. *Y's Way to Physical Fitness*, 3rd ed. Tables read
   at brianmac.co.uk/pressuptst.htm, which also carries McArdle 2000, *Essentials of Exercise
   Physiology*.
-- Antonetti V. 1999. *Total Fitness*. Table read at
-  topendsports.com/testing/tests/home-squat.htm
+- Alaranta H, et al. 1994. Non-dynamometric trunk performance tests: reliability and normative
+  data. *Scand J Rehabil Med* 26:211–215. doi:10.2340/165019771994264211215
+- Hong Kong Leisure and Cultural Services Department. Physical Fitness Test for the Community
+  2021-22, research report, Table 7-11.
+- CSEP-PATH, 2nd ed. 2019. Push-up assessment, reprinted by ACE.
+- Tomkinson GR, et al. 2025. International norms for adult handgrip strength. *J Sport Health
+  Sci*. PMC11863340
 - US Marine Corps. MCO 6100.13A, pull-up scoring tables. fitness.marines.mil
 - Negrete RJ, et al. 2010. Reliability, minimal detectable change, and normative values for
   tests of upper extremity function and power. *J Strength Cond Res*.
