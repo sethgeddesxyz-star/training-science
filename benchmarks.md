@@ -9,7 +9,7 @@ time and see where the gaps are. It never sets a load. It may hand the block rev
 - **Gate:** Never in Strength week 4, never within 48 h after HIIT, never on a readiness flag (a flag defers the whole card).
 - **Gate:** A test on a joint under an open pain protocol is deferred, not substituted. The rest of the card runs.
 - **Gate:** Broad jump only with no knee, ankle or foot protocol open, and only if the user already jumps or the power card has cleared it.
-- **Gate:** Strength checks: one all-out set each, ended at the first rep or second that loses form, never ground out. The check replaces that day's deload sets for the same pattern; it is not added on top.
+- **Gate:** Strength checks: one all-out set each, ended at the first rep or second that loses form, never ground out. All on the check day at the end of the deload, never on its first day and never on a loading day.
 - **Gate:** Farmer carry is deferred under an open back protocol; bodyweight squat, chair stand and sit and rise under an open knee protocol or while the user reports knee pain in deep bending.
 - **Gate:** A sensation ends that test and is a pain report. A test cut short or refused is "not taken", never a miss. No attempt beyond the stated count.
 - **Gate:** The test order below is fixed, with the same warm-up, time of day and equipment each time. Retests are only comparable that way.
@@ -19,7 +19,8 @@ time and see where the gaps are. It never sets a load. It may hand the block rev
 ## Protocol
 
 Every 8 weeks, in a deload week (the first one at or after the due date, so with 5-week
-blocks it is usually every second deload). The baseline is spread over that week's sessions.
+blocks it is usually every second deload). The strength checks close that
+week, so every card is taken rested; the other sets go on any of its days that their gates allow.
 If the next deload is more than 2 weeks past due, run it on a rest day. Overdue is not a miss.
 
 **Function and balance set**, one session of 15-20 min after a short warm-up, in this order:
@@ -32,18 +33,22 @@ If the next deload is more than 2 weeks past due, run it on a rest day. Overdue 
 | 4 | 30-s chair stand | standard chair, arms crossed, full stand and full sit | reps |
 | 5 | Sit and rise (optional) | from standing, sit on the floor and stand up; start at 10, minus 1 per hand, knee, forearm or side of leg used, minus 0.5 per wobble | 0-10 |
 
-**Strength checks**, spread over the deload's lifting days, right after warm-up and prehab.
-Rest at least 5 min between two checks on one day. Full-body or upper/lower splits keep the
-pairs and the order.
+**Strength checks**, one session of about 35-45 min on a **check day** that closes the deload:
+after every lifting day type has had its deload session, at least 24 h after the last of them,
+at least 48 h after HIIT and at least 48 h before the first session of the next block. That
+rest may run past the deload's day 7. Nothing hard for the arms, trunk or legs in the 24 h
+before. Easy warm-up, required prehab, then the checks in this order with at least 5 min
+between them. Short, strength-like efforts come first and long holds last; the pulls and the
+grip tests are kept apart.
 
-| Day | Test | Protocol | Result |
+| Order | Test | Protocol | Result |
 |---|---|---|---|
-| Push, 1st | Push-up max | floor push-up, chest to a fist off the floor, full lockout, hips level, no pause over 1 s; if there is no clean floor rep, the current ladder step | reps (and step) |
-| Push, 2nd | Plank | forearms, elbows under shoulders, straight line; ends at the second form cue; stop at 180 s | s |
-| Legs, 1st | Bodyweight squat max | to the same box or chair every time, thighs about parallel, light touch, full stand, steady tempo; stop at 50 | reps |
-| Legs, 2nd | Farmer carry | half of today's bodyweight in total, a quarter per hand, nearest bells, upright walk; stop at 120 s | s at load |
-| Pull, 1st | Pull-up max | dead hang, chin over the bar, no kip. At 0: log 0, then reps at the lightest machine or band assist | reps |
-| Pull, 2nd | Dead hang | overhand, straight arms, no swing, no straps; stop at 120 s | s |
+| 1 | Pull-up max | dead hang, chin over the bar, no kip. At 0: log 0, then reps at the lightest machine or band assist | reps |
+| 2 | Push-up max | floor push-up, chest to a fist off the floor, full lockout, hips level, no pause over 1 s; if there is no clean floor rep, the current ladder step | reps (and step) |
+| 3 | Bodyweight squat max | to the same box or chair every time, thighs about parallel, light touch, full stand, steady tempo; stop at 50 | reps |
+| 4 | Farmer carry | half of today's bodyweight in total, a quarter per hand, nearest bells, upright walk; stop at 120 s | s at load |
+| 5 | Plank | forearms, elbows under shoulders, straight line; ends at the second form cue; stop at 180 s | s |
+| 6 | Dead hang | overhand, straight arms, no swing, no straps; stop at 120 s | s |
 
 **Aerobic and e1RM**, on a separate day, at least 24 h from those sets and from any leg session:
 

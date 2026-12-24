@@ -5,6 +5,14 @@ pin by name (`git -C system checkout v1.1`), and each entry says what changed fo
 trainer's behaviour. Dates are the day the rule landed. Inside the rule files, every added
 or clarified rule also carries its own `(added YYYY-MM-DD)` note.
 
+## v2.3 - 2026-12-24
+
+- **Strength checks close the deload** (`benchmarks.md`). They were spread over the deload's
+  lifting days, which put a max test on its first day, when block fatigue is highest. They now
+  run together on one check day after the last deload session, at least 48 h before the next
+  block, in a fixed order that separates the pulls and the grip tests. Every card is taken
+  rested, so cards compare. The deload's own sets are no longer replaced by a check.
+
 ## v2.2 - 2026-12-19
 
 - **Scorecard bands from measured adults.** Plank (men and women 40-59) and squat (men 45-49, women

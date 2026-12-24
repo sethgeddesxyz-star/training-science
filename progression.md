@@ -137,7 +137,8 @@ The deload is complete when **every lifting day type has had one deload session*
 **at least 5 days have passed** counting the first deload session as day 1. Any session
 inside that window is a deload session. Day 7 is the ceiling. The deload week is also the
 place for a change of pace (a kettlebell or strap session at deload effort counts for the
-day type whose patterns it covers), for a due scorecard, and for the block review.
+day type whose patterns it covers), for a due scorecard (its strength checks get a day
+of their own at the end, `benchmarks.md`), and for the block review.
 
 ## 8. Ceiling
 
